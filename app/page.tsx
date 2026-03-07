@@ -220,18 +220,18 @@ export default function FarmBrainWebsite() {
       `}</style>
 
       {/* ── NAVBAR ── */}
-      <header className={`fixed top-0 left-0 right-0 z-40 transition-all duration-500 ${scrolled ? 'bg-[#faf8f4]/95 backdrop-blur-md shadow-sm' : 'bg-transparent'}`}>
+      <header className={`fixed top-0 left-0 right-0 z-40 transition-all duration-500 ${scrolled ? 'bg-[#0a3d3d]/80 backdrop-blur-md shadow-sm' : 'bg-[#0a3d3d]'}`}>
         <div className="max-w-7xl mx-auto px-6 md:px-10 xl:px-16">
           <div className="flex items-center justify-between h-20">
             {/* Logo */}
-            <div className="flex items-center">
+            <div className="flex items-center ">
               <Image src="/images/logo.png" alt="FarmBrain" height={36} width={120} className="h-9 w-auto object-contain" />
             </div>
 
             {/* Desktop nav */}
             <nav className="hidden md:flex items-center gap-10">
               {[['Solution', '#solution'], ['How It Works', '#how-it-works'], ['Why Different', '#difference'], ['Our Story', '#story']].map(([label, href]) => (
-                <a key={label} href={href} className="link-hover text-sm font-medium text-[#0a3d3d]/80 hover:text-[#0a3d3d] transition-colors tracking-wide">
+                <a key={label} href={href} className="link-hover text-sm font-medium text-white hover:text-gray-200 transition-colors tracking-wide">
                   {label}
                 </a>
               ))}
@@ -239,7 +239,7 @@ export default function FarmBrainWebsite() {
 
             {/* CTA */}
             <div className="hidden md:flex items-center gap-4">
-              <button onClick={openWaitlist} className="bg-[#0a3d3d] text-[#faf8f4] text-sm font-medium px-7 py-3 hover:bg-[#0c4a4a] transition-colors tracking-wide">
+              <button onClick={openWaitlist} className="bg-[#faf8f4] text-[#0a3d3d] text-sm font-medium px-7 py-3 hover:bg-[#c9c5bd] transition-colors tracking-wide">
                 Join Waitlist
               </button>
             </div>
