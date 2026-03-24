@@ -604,6 +604,69 @@ export default function FarmBrainWebsite() {
         </div>
       </section>
 
+      {/* ── PARTNERS ── */}
+      <section className="py-20 md:py-28 px-6 md:px-10 xl:px-16 bg-[#faf8f4] border-t border-[#0a3d3d]/8">
+        <div className="max-w-7xl mx-auto">
+          <div className="ornament mb-8 justify-center">Partners & Organizations</div>
+          <h2 className="display text-4xl md:text-5xl font-light text-center mb-4 leading-[1.1]">
+            Organizations working<br />with us.
+          </h2>
+          <p className="text-[#0a3d3d]/60 font-light text-center mb-14 max-w-lg mx-auto leading-relaxed">
+            We're proud to work alongside trusted partners who share our commitment to transforming agriculture across Africa.
+          </p>
+
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-6 md:gap-12">
+          {/* ImpactDriver */}
+            <a
+              href="https://impactdriver.org"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex flex-col items-center gap-4 border border-[#0a3d3d]/10 hover:border-[#0a3d3d]/40 bg-white px-10 py-8 transition-all duration-300 hover:shadow-lg hover:-translate-y-1 min-w-55"
+            >
+              <div className="h-14 flex items-center justify-center">
+                {/* Logo placeholder — replace src with actual logo */}
+                <Image
+                  src="/images/image.png"
+                  alt="JuniorForge"
+                  width={160}
+                  height={48}
+                  className="h-10 w-auto object-contain opacity-80 group-hover:opacity-100 transition-opacity"
+                />
+              </div>
+              <div className="w-8 h-px bg-[#0a3d3d]/20 group-hover:w-16 transition-all duration-300" />
+              <span className="text-[10px] font-medium tracking-widest uppercase text-[#0a3d3d]/40 group-hover:text-[#0a3d3d]/60 transition-colors">
+                impactdriver.org ↗
+              </span>
+            </a>
+            {/* Divider on larger screens */}
+            <div className="hidden sm:block w-px h-24 bg-[#0a3d3d]/10" />
+
+            {/* JuniorForge */}
+            <a
+              href="https://juniorforge.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex flex-col items-center gap-4 border border-[#0a3d3d]/10 hover:border-[#0a3d3d]/40 bg-white px-10 py-8 transition-all duration-300 hover:shadow-lg hover:-translate-y-1 min-w-55"
+            >
+              <div className="h-14 flex items-center justify-center">
+                {/* Logo placeholder — replace src with actual logo */}
+                <Image
+                  src="/images/juniorforge.png"
+                  alt="JuniorForge"
+                  width={160}
+                  height={48}
+                  className="w-auto object-contain opacity-80 group-hover:opacity-100 transition-opacity"
+                />
+              </div>
+              <div className="w-8 h-px bg-[#0a3d3d]/20 group-hover:w-16 transition-all duration-300" />
+              <span className="text-[10px] font-medium tracking-widest uppercase text-[#0a3d3d]/40 group-hover:text-[#0a3d3d]/60 transition-colors">
+                juniorforge.com ↗
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
       {/* ── STORY ── */}
       <section id="story" className="py-24 md:py-32 px-6 md:px-10 xl:px-16 bg-[#faf8f4]">
         <div className="max-w-7xl mx-auto">
